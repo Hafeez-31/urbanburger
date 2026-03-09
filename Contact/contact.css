@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: #f8f8f8;
+}
+
+
+.navbar {
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-left img {
+    width: 210px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-item {
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.nav-item a {
+    color: white;
+}
+
+.nav-item:hover {
+    color: #F77F00;
+}
+
+.nav-item a:hover {
+    color: #F77F00;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-right i {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.nav-right a {
+    color: white;
+}
+
+.nav-right a:hover {
+    color: #F77F00;
+}
+
+.cart-icon-container {
+    position: relative;
+    display: inline-block;
+    font-size: 22px;
+    margin-right: 20px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #D62828;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 3px 7px;
+    border-radius: 50%;
+    display: none;
+}
+
+.signin-btn {
+    background-color: #D62828;
+    color: white;
+    border: none;
+    font-size: 15px;
+    padding: 12px 35px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.signin-btn:hover {
+    transform: scale(0.90);
+    background-color: #F77F00;
+}
+
+.contact-section {
+    padding: 40px 10%;
+}
+
+.contact-section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-form,
+.contact-info {
+    flex: 1;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    background-color: #8b8a8a46;
+    border-radius: 6px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff3c00;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ff3c00;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background: #e63300;
+}
+
+.contact-info h3 {
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.contact-info i {
+    font-size: 18px;
+}
+
+.contact-info span {
+    color: blue;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#formMessage {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.footer {
+    background-color: black;
+    color: #fff;
+    padding: 60px 90px 20px;
+    border-top-left-radius: 25%;
+    border-top-right-radius: 25%;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+}
+
+.footer-col img {
+    width: 220px;
+    height: 55px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.footer-col h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.footer-col span {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-col i {
+    font-size: 15px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #F77F00;
+}
+
+.social-icons a {
+    color: black;
+    font-size: 18px;
+    margin-right: 10px;
+    background-color: #ccc;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #fff;
+    background-color: #D62828;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #aaa;
+}

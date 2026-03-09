@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Urban Burger | Home</title>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-left">
+            <a href="./index.html"><img src="./images/logo.png" alt="Urban Burger Logo"></a>
+        </div>
+
+        <nav class="nav-center">
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#menu">Menu</a></li>
+                <li class="nav-item"><a href="./Cart/cart.html">Cart</a></li>
+                <li class="nav-item"><a href="./Orders/orders.html">Orders</a></li>
+                <li class="nav-item"><a href="./Contact/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-right">
+            <div class="cart-icon-container">
+                <a href="./Cart/cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count" class="cart-count">0</span>
+                </a>
+            </div>
+            <button class="signin-btn">SIGN IN</button>
+        </div>
+    </header>
+    <section class="hero-section" id="home" onclick="goTopage('home')">
+        <div class="hero-back">
+            <div class="hero-text">
+                <h2>Welcome to Urban Burger</h2>
+                <p>Delicious burgers made with fresh ingredients. Order now and satisfy your cravings!</p>
+                <button class="order-btn">View Menu</button>
+            </div>
+            <div class="categories-popup">
+                <div class="categories-container">
+                    <span class="close-btn">&times;</span>
+
+                    <button class="category-btn" data-filter="classic">
+                        <img src="./images/classicburger.png" alt="Classic Burger" class="category-image">
+                        Classic
+                    </button>
+                    <button class="category-btn" data-filter="cheese">
+                        <img src="./images/cheeseburger.png" alt="Cheese Burger" class="category-image">
+                        Cheese</button>
+                    <button class="category-btn" data-filter="bacon">
+                        <img src="./images/baconburger.jpg" alt="Bacon Burger" class="category-image">
+                        Bacon</button>
+                    <button class="category-btn" data-filter="beef">
+                        <img src="./images/beefburger.jpg" alt="Beef Burger" class="category-image">
+                        Beef</button>
+                    <button class="category-btn" data-filter="bbq">
+                        <img src="./images/bbqburger.jpg" alt="BBQ Burger" class="category-image">
+                        BBQ</button>
+                    <button class="category-btn" data-filter="chicken">
+                        <img src="./images/chickenburger.png" alt="Chicken Burger" class="category-image">
+                        Chicken</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="menu" onclick="goTopage('menu')">
+        <div class="menu-section">
+            <h2>Our Menu</h2>
+            <div class="categories">
+                <button class="category-btn active" data-filter="all">All</button>
+                <button class="category-btn" data-filter="classic">Classic</button>
+                <button class="category-btn" data-filter="cheese">Cheese</button>
+                <button class="category-btn" data-filter="bacon">Bacon</button>
+                <button class="category-btn" data-filter="beef">Beef</button>
+                <button class="category-btn" data-filter="bbq">BBQ</button>
+                <button class="category-btn" data-filter="chicken">Chicken</button>
+            </div>
+            <div class="menu-items">
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/classicburger.png" alt="Classic Burger">
+                    <div class="menu-item-content">
+                        <h3>Classic Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>199</span>
+                        <button class="add-to-cart-btn" data-name="Classic Burger" data-price="199"
+                            data-image="images/classicburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="cheese">
+                    <img src="./images/cheeseburger.png" alt="Cheese Burger">
+                    <div class="menu-item-content">
+                        <h3>Cheese Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>249</span>
+                        <button class="add-to-cart-btn" data-name="Cheese Burger" data-price="249"
+                            data-image="../images/cheeseburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="bacon">
+                    <img src="./images/baconburger.jpg" alt="Bacon Burger">
+                    <div class="menu-item-content">
+                        <h3>Bacon Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>299</span>
+                        <button class="add-to-cart-btn" data-name="Bacon Burger" data-price="299"
+                            data-image="images/baconburger.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="cheese">
+                    <img src="./images/doublecheeseburger.png" alt="Double Cheese Burger">
+                    <div class="menu-item-content">
+                        <h3>Double Cheese Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>349</span>
+                        <button class="add-to-cart-btn" data-name="Double Cheese Burger" data-price="349"
+                            data-image="images/doublecheeseburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="beef">
+                    <img src="./images/beefburger.jpg" alt="Beef Burger">
+                    <div class="menu-item-content">
+                        <h3>Beef Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>379</span>
+                        <button class="add-to-cart-btn" data-name="Beef Burger" data-price="379"
+                            data-image="images/beefburger.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="bbq">
+                    <img src="./images/bbqburger.jpg" alt="BBQ Burger">
+                    <div class="menu-item-content">
+                        <h3>BBQ Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>429</span>
+                        <button class="add-to-cart-btn" data-name="BBQ Burger" data-price="429"
+                            data-image="images/bbqburger.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="chicken">
+                    <img src="./images/chickenburger.png" alt="Chicken Burger">
+                    <div class="menu-item-content">
+                        <h3>Chicken Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>149</span>
+                        <button class="add-to-cart-btn" data-name="Chicken Burger" data-price="149"
+                            data-image="images/chickenburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/vegburger.jpg" alt="Classic Veg Burger">
+                    <div class="menu-item-content">
+                        <h3>Classic Veg Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>89</span>
+                        <button class="add-to-cart-btn" data-name="Classic Veg Burger" data-price="89"
+                            data-image="images/vegburger.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/onionburger.jpg" alt="Onion Burger">
+                    <div class="menu-item-content">
+                        <h3>Classic Onion Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>119</span>
+                        <button class="add-to-cart-btn" data-name="Classic Onion Burger" data-price="119"
+                            data-image="images/onionburger.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/eggburger.png" alt="Egg Burger">
+                    <div class="menu-item-content">
+                        <h3>Classic Egg Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>99</span>
+                        <button class="add-to-cart-btn" data-name="Classic Egg Burger" data-price="99"
+                            data-image="images/eggburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/spicyburger.png" alt="Spicy Burger">
+                    <div class="menu-item-content">
+                        <h3>Classic Spicy Burger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>149</span>
+                        <button class="add-to-cart-btn" data-name="Clssic Spicy Burger" data-price="149"
+                            data-image="images/spicyburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="classic">
+                    <img src="./images/hamburger.png" alt="HamBurger">
+                    <div class="menu-item-content">
+                        <h3>Classic Hamburger</h3>
+                    </div>
+                    <div class="rating">
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star filled"></span>
+                        <span class="star half"></span>
+                        <span class="star "></span>
+                    </div>
+                    <div class="price">
+                        <span><i class="fa-solid fa-indian-rupee-sign"></i>169</span>
+                        <button class="add-to-cart-btn" data-name="Classic Hamburger" data-price="169"
+                            data-image="images/hamburger.png">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <button id="viewToggleBtn" class="view-toggle-btn">
+                View More
+            </button>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <a href="./index.html"><img src="./images/logo.png" alt="Urban Burger Logo"></a>
+
+                <p>Delicious burgers made with fresh ingredients.
+                    Taste the best in town</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="./Cart/cart.html">Cart</a></li>
+                    <li><a href="./Orders/orders.html">Orders</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-envelope"></i> <span>support@urbanburger.com</span></p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-location-dot"></i> Chennai, Tamilnadu, India</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Urban Burger. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
