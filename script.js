@@ -1,10 +1,10 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    const filterButtons = document.querySelectorAll(".categories .category-btn");
+    const filterButtons = document.querySelectorAll(".category-btn");
     const allMenuItems = document.querySelectorAll(".menu-item");
     const toggleBtn = document.getElementById("viewToggleBtn");
 
-    const visibleCount = 8;   
+    const visibleCount = 8;
     let expanded = false;
     let currentFilter = "all";
 
@@ -43,18 +43,41 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // Category button click
     filterButtons.forEach(button => {
+
         button.addEventListener("click", function () {
 
-            filterButtons.forEach(btn => btn.classList.remove("active"));
-            this.classList.add("active");
+            const filterValue = this.getAttribute("data-filter");
 
-            currentFilter = this.getAttribute("data-filter");
+            // menu category buttons மட்டும் active change
+            document.querySelectorAll(".categories .category-btn")
+                .forEach(btn => btn.classList.remove("active"));
+
+            const menuBtn = document.querySelector(
+                `.categories .category-btn[data-filter="${filterValue}"]`
+            );
+
+            if (menuBtn) {
+                menuBtn.classList.add("active");
+            }
+
+            currentFilter = filterValue;
             expanded = false;
 
             updateMenuDisplay();
-        });
-    });
 
+            // scroll to menu
+            const menuSection = document.getElementById("menu");
+            if (menuSection) {
+                menuSection.scrollIntoView({ behavior: "smooth" });
+            }
+
+            // close popup
+            const popup = document.querySelector(".categories-popup");
+            if (popup) popup.classList.remove("show");
+
+        });
+
+    });
     // View More / Less button
     if (toggleBtn) {
         toggleBtn.addEventListener("click", function () {
