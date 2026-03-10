@@ -298,10 +298,18 @@ html {
     margin-bottom: 50px;
 }
 
-.menu-section h2 {
+.menu-head h2 {
     font-size: 36px;
-    margin-bottom: 50px;
+    margin-bottom: 10px;
     text-align: center;
+}
+
+.menu-head .hr-line {
+    display: block;
+    width: 95px;
+    height: 2px;
+    background-color: #F77F00;
+    margin: 0 auto 40px;
 }
 
 .menu-items {

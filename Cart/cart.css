@@ -31,10 +31,11 @@ html {
 
 .nav-menu {
     display: flex;
-    gap: 35px;
+    gap: 40px;
 }
 
 .nav-item {
+    position: relative;
     font-size: 20px;
     cursor: pointer;
     transition: 0.3s ease;
@@ -52,10 +53,24 @@ html {
     color: #F77F00;
 }
 
+.nav-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px; 
+    width: 0%;
+    height: 2px;
+    background: #FF8F00;
+    transition: width 0.3s ease;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
 .nav-right {
     display: flex;
     align-items: center;
-    gap: 10px;
 }
 
 .nav-right i {
